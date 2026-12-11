@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://znck.github.io/feeds/openai-research.xml</id>
     <title>OpenAI Research</title>
-    <updated>2026-12-10T18:13:17.923Z</updated>
+    <updated>2026-12-11T00:29:20.214Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>OpenAI Research</name>
@@ -466,5 +466,12 @@
         <link href="https://openai.com/index/perplexity-and-intelligence/"/>
         <updated>2026-11-22T18:10:46.195Z</updated>
         <summary type="html"><![CDATA[How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reconstructing molecular structures with AI]]></title>
+        <id>https://openai.com/index/reconstructing-molecular-structures-with-ai/</id>
+        <link href="https://openai.com/index/reconstructing-molecular-structures-with-ai/"/>
+        <updated>2026-12-11T00:29:20.050Z</updated>
+        <summary type="html"><![CDATA[OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.]]></summary>
     </entry>
 </feed>
