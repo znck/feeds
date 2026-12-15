@@ -534,6 +534,14 @@
             "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
             "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
             "date_modified": "2026-12-11T00:29:20.050Z"
+        },
+        {
+            "id": "https://openai.com/index/dynamic-weird-machine-programming/",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+            "title": "Dynamic Weird Machine Programming",
+            "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+            "date_modified": "2026-12-15T18:14:29.428Z"
         }
     ]
 }
