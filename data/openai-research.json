@@ -541,5 +541,13 @@
     "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
     "discoveredAt": "2026-12-19T00:22:02.171Z"
+  },
+  {
+    "slug": "the-demand-for-frontier-intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "title": "The demand for frontier intelligence",
+    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+    "discoveredAt": "2026-12-21T18:11:22.119Z"
   }
 ]

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://znck.github.io/feeds/openai-research.xml</id>
     <title>OpenAI Research</title>
-    <updated>2026-12-21T12:13:24.021Z</updated>
+    <updated>2026-12-21T18:11:22.249Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>OpenAI Research</name>
@@ -487,5 +487,12 @@
         <link href="https://openai.com/index/human-oversight-of-ai-research/"/>
         <updated>2026-12-19T00:22:02.171Z</updated>
         <summary type="html"><![CDATA[OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The demand for frontier intelligence]]></title>
+        <id>https://openai.com/index/the-demand-for-frontier-intelligence/</id>
+        <link href="https://openai.com/index/the-demand-for-frontier-intelligence/"/>
+        <updated>2026-12-21T18:11:22.119Z</updated>
+        <summary type="html"><![CDATA[OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.]]></summary>
     </entry>
 </feed>
