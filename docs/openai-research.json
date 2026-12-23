@@ -558,6 +558,14 @@
             "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
             "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
             "date_modified": "2026-12-21T18:11:22.119Z"
+        },
+        {
+            "id": "https://openai.com/index/animating-worlds/",
+            "url": "https://openai.com/index/animating-worlds/",
+            "title": "Animating worlds",
+            "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+            "date_modified": "2026-12-23T18:10:37.253Z"
         }
     ]
 }
